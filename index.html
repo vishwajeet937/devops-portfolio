@@ -1,693 +1,280 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Vishwajeet Kumar — DevOps Engineer specializing in AWS, Azure, Kubernetes, Terraform and CI/CD.">
-
-    <title>Vishwajeet Kumar | DevOps Engineer Portfolio</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Vishwajeet Kumar — DevOps Engineer specializing in AWS, Azure, Kubernetes, Terraform and CI/CD.">
+<title>Vishwajeet Kumar | DevOps Engineer Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <div class="ambient ambient-one"></div>
-    <div class="ambient ambient-two"></div>
-
-    <!-- NAVIGATION -->
-    <header class="nav-wrap">
-        <nav class="nav container">
-
-            <a class="brand" href="#home">
-                <span class="brand-mark">VK</span>
-                <span>Vishwajeet <span class="accent">Portfolio.</span></span>
-            </a>
-
-            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
-                ☰
-            </button>
-
-            <div class="nav-links" id="navLinks">
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#experience">Experience</a>
-                <a href="#why-connect">Why Connect</a>
-                <a href="#education">Education</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact" class="nav-cta">
-                    Let's connect <span>↗</span>
-                </a>
-            </div>
-
-        </nav>
-    </header>
-
-    <main>
-
-        <!-- HERO SECTION -->
-        <section class="hero container" id="home">
-
-            <div class="hero-copy">
-
-                <div class="eyebrow">
-                    <span class="pulse"></span>
-                    OPEN TO DEVOPS / CLOUD OPPORTUNITIES
-                </div>
-
-                <p class="hello">Hello, I'm</p>
-
-                <h1>
-                    Vishwajeet <span class="gradient-text">Kumar</span>
-                </h1>
-
-                <h2>
-                    DevOps Engineer <span class="muted">|</span> Cloud & Automation
-                </h2>
-
-                <p class="hero-text">
-                    I build reliable cloud infrastructure, automate delivery pipelines,
-                    and help teams ship applications with confidence.
-                </p>
-
-                <div class="hero-tags">
-                    <span>AWS</span>
-                    <span>Azure</span>
-                    <span>Kubernetes</span>
-                    <span>Terraform</span>
-                    <span>CI/CD</span>
-                </div>
-
-                <div class="hero-actions">
-                    <a class="btn btn-primary" href="#projects">
-                        Explore my work <span>↘</span>
-                    </a>
-
-                    <a class="btn btn-ghost" href="mailto:vishwajeetkumar706514@gmail.com">
-                        Contact me
-                    </a>
-                </div>
-                <div class="socials">
-                    <a href="https://www.linkedin.com/in/vishwajeet-kumar-devops/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-                    <a href="https://github.com/vishwajeet937" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                    <a href="mailto:vishwajeetkumar706514@gmail.com">Email ↗</a>
-                </div>
-            </div>
-            <div class="profile-wrapper">
-                <img
-                    src="profile.png"
-                    alt="Vishwajeet Kumar"
-                    class="profile-photo"
-                >
-            </div>
-        </section>
-        <!-- ABOUT SECTION -->
-        <section class="section container" id="about">
-            <div class="section-kicker">01 — ABOUT ME</div>
-            <div class="section-heading">
-                <h2>
-                    Turning infrastructure<br>
-                    <span class="gradient-text">into an advantage.</span>
-                </h2>
-                <p>Practical engineering. Thoughtful automation. Reliable delivery.</p>
-            </div>
-
-            <div class="about-grid">
-
-                <div class="about-card">
-                    <div class="big-number">4.6<span>+</span></div>
-                    <h3>Years of experience</h3>
-                    <p>
-                        Working across cloud, automation, containerization
-                        and deployment workflows.
-                    </p>
-                </div>
-
-                <div class="about-copy">
-
-                    <p class="lead">
-                        I'm a DevOps Engineer focused on building and maintaining
-                        cloud-native environments and dependable CI/CD workflows.
-                    </p>
-
-                    <p>
-                        My work spans infrastructure provisioning with Terraform,
-                        containerization with Docker, Kubernetes deployments,
-                        pipeline automation, monitoring and production troubleshooting.
-                        I enjoy collaborating with development teams to make releases
-                        smoother, safer and more repeatable.
-                    </p>
-
-                    <div class="about-facts">
-
-                        <div>
-                            <small>FOCUS</small>
-                            <b>Cloud & DevOps</b>
-                        </div>
-
-                        <div>
-                            <small>PLATFORMS</small>
-                            <b>AWS · Azure</b>
-                        </div>
-
-                        <div>
-                            <small>LOCATION</small>
-                            <b>India · Open to Pan-India</b>
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- SKILLS SECTION -->
-        <section class="section section-alt" id="skills">
-
-            <div class="container">
-
-                <div class="section-kicker">02 — TOOLKIT</div>
-
-                <div class="section-heading">
-                    <h2>
-                        Tools I work <span class="gradient-text">with.</span>
-                    </h2>
-                    <p>
-                        A practical toolkit for modern infrastructure and software delivery.
-                    </p>
-                </div>
-
-                <div class="skill-grid">
-
-                    <article class="skill-card">
-                        <div class="skill-icon">☁</div>
-                        <h3>Cloud Platforms</h3>
-                        <p>AWS · Microsoft Azure</p>
-                        <div class="skill-bar"><i style="width:88%"></i></div>
-                    </article>
-
-                    <article class="skill-card">
-                        <div class="skill-icon">▦</div>
-                        <h3>Containers</h3>
-                        <p>Docker · Kubernetes · Helm</p>
-                        <div class="skill-bar"><i style="width:86%"></i></div>
-                    </article>
-
-                    <article class="skill-card">
-                        <div class="skill-icon">⌘</div>
-                        <h3>Infrastructure as Code</h3>
-                        <p>Terraform · Ansible</p>
-                        <div class="skill-bar"><i style="width:84%"></i></div>
-                    </article>
-
-                    <article class="skill-card">
-                        <div class="skill-icon">⟳</div>
-                        <h3>CI/CD & GitOps</h3>
-                        <p>Jenkins · GitHub Actions · Harness · Argo CD</p>
-                        <div class="skill-bar"><i style="width:87%"></i></div>
-                    </article>
-
-                    <article class="skill-card">
-                        <div class="skill-icon">◉</div>
-                        <h3>Monitoring</h3>
-                        <p>Prometheus · Grafana · CloudWatch</p>
-                        <div class="skill-bar"><i style="width:78%"></i></div>
-                    </article>
-
-                    <article class="skill-card">
-                        <div class="skill-icon">⌁</div>
-                        <h3>Programming & Scripting</h3>
-                        <p>Java · Python · Bash</p>
-                        <div class="skill-bar"><i style="width:82%"></i></div>
-                    </article>
-
-                    <article class="skill-card">
-                        <div class="skill-icon">▤</div>
-                        <h3>Databases</h3>
-                        <p>SQL · MySQL</p>
-                        <div class="skill-bar"><i style="width:76%"></i></div>
-                    </article>
-
-                    <article class="skill-card">
-                        <div class="skill-icon">⌗</div>
-                        <h3>Data Structures & Algorithms</h3>
-                        <p>DSA · Problem Solving</p>
-                        <div class="skill-bar"><i style="width:75%"></i></div>
-                    </article>
-
-                    <article class="skill-card">
-                        <div class="skill-icon">⌁</div>
-                        <h3>Operating Systems & Version Control</h3>
-                        <p>Linux · Git · GitHub</p>
-                        <div class="skill-bar"><i style="width:82%"></i></div>
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- EXPERIENCE SECTION -->
-        <section class="section container" id="experience">
-
-            <div class="section-kicker">03 — EXPERIENCE</div>
-
-            <div class="section-heading">
-                <h2>
-                    Where I've <span class="gradient-text">contributed.</span>
-                </h2>
-                <p>
-                    Professional experience in DevOps engineering and cloud operations.
-                </p>
-            </div>
-
-            <div class="timeline">
-
-                <div class="timeline-dot"></div>
-
-                <div class="experience-card">
-
-                    <div class="exp-top">
-                        <div>
-                            <span class="exp-label">PROFESSIONAL EXPERIENCE</span>
-                            <h3>DevOps Engineer</h3>
-                            <p class="company">VZURE SOFTWARE NETWORK SOLUTION</p>
-                        </div>
-
-                        <span class="date-pill">Oct 2022 – Present</span>
-                    </div>
-
-                    <ul>
-                        <li>Worked on CI/CD pipeline management and application release automation using Jenkins and GitHub Actions.</li>
-                        <li>Provisioned and managed AWS and Azure cloud infrastructure using Terraform.</li>
-                        <li>Containerized applications using Docker and supported Kubernetes deployments on EKS and AKS.</li>
-                        <li>Automated configuration management and deployment tasks using Ansible and scripting.</li>
-                        <li>Implemented monitoring and logging using Prometheus, Grafana and AWS CloudWatch.</li>
-                        <li>Integrated SonarQube and Trivy into CI/CD workflows for code quality and container security scanning.</li>
-                        <li>Troubleshot deployment failures, infrastructure issues and production incidents.</li>
-                        <li>Collaborated with development and QA teams to improve release reliability and delivery workflows.</li>
-                    </ul>
-
-                    <div class="tag-row">
-                        <span>AWS</span>
-                        <span>Azure</span>
-                        <span>Terraform</span>
-                        <span>Ansible</span>
-                        <span>Docker</span>
-                        <span>Kubernetes</span>
-                        <span>Jenkins</span>
-                        <span>GitHub Actions</span>
-                        <span>Prometheus</span>
-                        <span>Grafana</span>
-                    </div>
-
-                </div>
-
-                <div class="timeline-dot"></div>
-
-                <div class="experience-card">
-
-                    <div class="exp-top">
-                        <div>
-                            <span class="exp-label">INTERNSHIP EXPERIENCE</span>
-                            <h3>DevOps Engineer Intern</h3>
-                            <p class="company">Triniti Corporation · Hyderabad, India</p>
-                        </div>
-
-                        <span class="date-pill">Jul 2022 – Sep 2022</span>
-                    </div>
-
-                    <p>
-                        Worked on AWS cloud infrastructure, automation, CI/CD implementation
-                        and containerization as part of the DevOps team.
-                    </p>
-
-                    <ul>
-                        <li>Created and managed AWS EC2 instances and configured Linux/Ubuntu servers based on application requirements.</li>
-                        <li>Worked with AWS services including EC2, VPC, S3, IAM, RDS, CloudFormation, CloudWatch and ElastiCache.</li>
-                        <li>Managed IAM roles and permissions to support secure cloud infrastructure access.</li>
-                        <li>Implemented CI/CD pipelines using Jenkins, Docker and Kubernetes.</li>
-                        <li>Created Dockerfiles and built customized Docker images for application deployments.</li>
-                        <li>Developed Ansible playbooks to automate deployment and configuration management.</li>
-                        <li>Assisted in maintaining build and release processes and technical documentation.</li>
-                        <li>Gained practical experience in cloud infrastructure, containerization and DevOps automation.</li>
-                    </ul>
-
-                    <div class="tag-row">
-                        <span>AWS</span>
-                        <span>EC2</span>
-                        <span>VPC</span>
-                        <span>S3</span>
-                        <span>IAM</span>
-                        <span>CloudFormation</span>
-                        <span>Jenkins</span>
-                        <span>Docker</span>
-                        <span>Kubernetes</span>
-                        <span>Ansible</span>
-                        <span>Linux</span>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- WHY CONNECT SECTION -->
-        <section class="section section-alt" id="why-connect">
-
-            <div class="container">
-
-                <div class="section-kicker">04 — WHY CONNECT WITH ME</div>
-
-                <div class="section-heading">
-                    <h2>
-                        Why Connect <span class="gradient-text">With Me?</span>
-                    </h2>
-                    <p>
-                        Sharing practical DevOps knowledge, hands-on experience
-                        and continuous learning in cloud and automation.
-                    </p>
-                </div>
-
-                <div class="skill-grid">
-
-                    <article class="skill-card">
-                        <div class="skill-icon">☁</div>
-                        <h3>DevOps & Cloud Insights</h3>
-                        <p>
-                            Sharing practical knowledge and insights about AWS,
-                            Azure, Kubernetes, Docker, Terraform and modern
-                            DevOps practices.
-                        </p>
-                    </article>
-
-                    <article class="skill-card">
-                        <div class="skill-icon">⚙</div>
-                        <h3>Hands-on Projects</h3>
-                        <p>
-                            Exploring real-world implementations covering cloud
-                            infrastructure, CI/CD pipelines, Kubernetes deployments
-                            and automation.
-                        </p>
-                    </article>
-
-                    <article class="skill-card">
-                        <div class="skill-icon">⌘</div>
-                        <h3>Automation & Best Practices</h3>
-                        <p>
-                            Sharing useful tools, techniques and best practices
-                            to improve deployment workflows, infrastructure
-                            management and operational efficiency.
-                        </p>
-                    </article>
-
-                    <article class="skill-card">
-                        <div class="skill-icon">↗</div>
-                        <h3>Continuous Learning</h3>
-                        <p>
-                            Continuously learning and exploring DevSecOps,
-                            GitOps, cloud-native technologies and emerging
-                            tools in the DevOps ecosystem.
-                        </p>
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- EDUCATION SECTION -->
-        <section class="section section-alt" id="education">
-
-            <div class="container">
-
-                <div class="section-kicker">05 — EDUCATION & FOUNDATION</div>
-
-                <div class="section-heading">
-                    <h2>
-                        My <span class="gradient-text">Education</span>
-                    </h2>
-                    <p>Academic background and technical foundation.</p>
-                </div>
-
-                <div class="experience-card">
-
-                    <div class="exp-top">
-
-                        <div>
-                            <span class="exp-label">BACHELOR'S DEGREE</span>
-                            <h3>Bachelor of Technology</h3>
-                            <p class="company">Computer Science & Engineering</p>
-                            <p class="company">Orissa Engineering College</p>
-                        </div>
-
-                        <span class="date-pill">Aug 2016 – Aug 2020</span>
-
-                    </div>
-
-                    <p class="company">
-                        Built a strong foundation in computer science,
-                        programming, operating systems, networking,
-                        databases, and software engineering.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- PROJECTS SECTION -->
-        <section class="section section-alt" id="projects">
-
-            <div class="container">
-
-                <div class="section-kicker">06 — SELECTED WORK</div>
-
-                <div class="section-heading">
-                    <h2>
-                        Projects that show<br>
-                        <span class="gradient-text">how I build.</span>
-                    </h2>
-                    <p>
-                        Representative project summaries. Add your repository
-                        and demo links before publishing.
-                    </p>
-                </div>
-
-                <div class="project-grid">
-
-                    <!-- PROJECT 1 -->
-                    <article class="project-card">
-
-                        <div class="project-art art-one">
-                            <span class="art-label">01 / CLOUD</span>
-                            <div class="cloud-shape">☁</div>
-                            <div class="art-caption">AWS · TERRAFORM · EKS</div>
-                        </div>
-
-                        <div class="project-content">
-                            <h3>AWS Cloud Infrastructure & EKS Deployment</h3>
-
-                            <p>
-                                Infrastructure automation with Terraform and
-                                containerized application deployment to Amazon EKS
-                                using Kubernetes and Helm.
-                            </p>
-
-                            <div class="tag-row">
-                                <span>AWS</span>
-                                <span>Terraform</span>
-                                <span>EKS</span>
-                                <span>Helm</span>
-                            </div>
-
-                            <a class="project-link" href="https://github.com/vishwajeet937" target="_blank" rel="noopener noreferrer">
-                                Explore GitHub <span>↗</span>
-                            </a>
-                        </div>
-
-                    </article>
-
-                    <!-- PROJECT 2 -->
-                    <article class="project-card">
-
-                        <div class="project-art art-two">
-                            <span class="art-label">02 / DELIVERY</span>
-                            <div class="pipeline">
-                                <i></i><i></i><i></i><i></i><i></i>
-                            </div>
-                            <div class="art-caption">BUILD · TEST · DEPLOY</div>
-                        </div>
-
-                        <div class="project-content">
-                            <h3>Automated CI/CD Pipeline</h3>
-
-                            <p>
-                                Pipeline workflow using Jenkins and GitHub Actions
-                                to automate build, validation, container image creation
-                                and deployment stages.
-                            </p>
-
-                            <div class="tag-row">
-                                <span>Jenkins</span>
-                                <span>GitHub Actions</span>
-                                <span>Docker</span>
-                                <span>CI/CD</span>
-                            </div>
-
-                            <a class="project-link" href="https://github.com/vishwajeet937" target="_blank" rel="noopener noreferrer">
-                                Explore GitHub <span>↗</span>
-                            </a>
-                        </div>
-
-                    </article>
-
-                    <!-- PROJECT 3 -->
-                    <article class="project-card">
-
-                        <div class="project-art art-three">
-                            <span class="art-label">03 / SECURITY</span>
-                            <div class="shield">◇</div>
-                            <div class="art-caption">SHIFT LEFT SECURITY</div>
-                        </div>
-
-                        <div class="project-content">
-                            <h3>DevSecOps Pipeline</h3>
-
-                            <p>
-                                Integrating code quality and container security
-                                checks into delivery workflows with tools such
-                                as SonarQube and Trivy.
-                            </p>
-
-                            <div class="tag-row">
-                                <span>SonarQube</span>
-                                <span>Trivy</span>
-                                <span>Docker</span>
-                                <span>DevSecOps</span>
-                            </div>
-
-                            <a class="project-link" href="https://github.com/vishwajeet937" target="_blank" rel="noopener noreferrer">
-                                Explore GitHub <span>↗</span>
-                            </a>
-                        </div>
-
-                    </article>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- CONTACT SECTION -->
-        <section class="section container" id="contact">
-
-            <div class="contact-panel">
-
-                <div class="section-kicker">LET'S CONNECT</div>
-
-                <h2>Let's Connect &amp; Collaborate</h2>
-
-                <p>
-                    Interested in DevOps, cloud engineering, automation or
-                    building reliable infrastructure? Feel free to connect
-                    and exchange ideas. I'm open to discussing opportunities
-                    and collaborating on technology projects.
-                </p>
-
-                <div class="contact-actions">
-
-                    <a class="btn btn-primary" href="mailto:vishwajeetkumar706514@gmail.com">
-                        Email Me
-                    </a>
-
-                    <a class="btn btn-ghost" href="tel:+919570381226">
-                        Call Me
-                    </a>
-
-                    <a class="btn btn-ghost"
-                       href="https://www.linkedin.com/in/vishwajeet-kumar-devops/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-                        Connect on LinkedIn
-                    </a>
-
-                </div>
-
-                <div class="contact-email">
-
-                    <p>Email: vishwajeetkumar706514@gmail.com</p>
-
-                    <p>Phone: +91 9570381226</p>
-
-                    <p>
-                        LinkedIn:
-                        <a href="https://www.linkedin.com/in/vishwajeet-kumar-devops/"
-                           target="_blank"
-                           rel="noopener noreferrer">
-                            Connect with me
-                        </a>
-                    </p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <!-- FOOTER -->
-    <footer class="footer container">
-
-        <a class="brand" href="#home">
-            <span class="brand-mark">VK</span>
-            <span>Vishwajeet <span class="accent">Portfolio.</span></span>
-        </a>
-
-        <span>
-            Designed &amp; built with care · ©
-            <span id="year"></span> Vishwajeet Kumar
-        </span>
-
-        <a href="#home">Back to top ↑</a>
-
-    </footer>
-
-    <script src="script.js"></script>
-
-    <!-- FOOTER YEAR + SMOOTH NAVIGATION -->
-    <script>
-        document.getElementById("year").textContent = new Date().getFullYear();
-
-        document.querySelectorAll('.nav-links a[href^="#"]').forEach(link => {
-            link.addEventListener('click', function(e) {
-                const target = document.querySelector(this.getAttribute('href'));
-
-                if (target) {
-                    e.preventDefault();
-
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-    </script>
+<div class="ambient ambient-one"></div>
+<div class="ambient ambient-two"></div>
+
+<header class="nav-wrap">
+<nav class="nav container">
+<a class="brand" href="#home">
+<span class="brand-mark">VK</span>
+<span>Vishwajeet <span class="accent">Portfolio.</span></span>
+</a>
+<button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+<div class="nav-links" id="navLinks">
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#experience">Experience</a>
+<a href="#why-connect">Why Connect</a>
+<a href="#education">Education</a>
+<a href="#projects">Projects</a>
+<a href="#contact" class="nav-cta">Let's connect <span>↗</span></a>
+</div>
+</nav>
+</header>
+
+<main>
+
+<section class="hero container" id="home">
+<div class="hero-copy">
+<div class="eyebrow"><span class="pulse"></span> OPEN TO DEVOPS / CLOUD OPPORTUNITIES</div>
+<p class="hello">Hello, I'm</p>
+<h1>Vishwajeet <span class="gradient-text">Kumar</span></h1>
+<h2>DevOps Engineer <span class="muted">|</span> Cloud & Automation</h2>
+<p class="hero-text">I build reliable cloud infrastructure, automate delivery pipelines, and help teams ship applications with confidence.</p>
+<div class="hero-tags">
+<span>AWS</span><span>Azure</span><span>Kubernetes</span><span>Terraform</span><span>CI/CD</span>
+</div>
+<div class="hero-actions">
+<a class="btn btn-primary" href="#projects">Explore my work <span>↘</span></a>
+<a class="btn btn-ghost" href="mailto:vishwajeetkumar706514@gmail.com">Contact me</a>
+</div>
+<div class="socials">
+<a href="https://www.linkedin.com/in/vishwajeet-kumar-devops/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+<a href="https://github.com/vishwajeet937" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+<a href="mailto:vishwajeetkumar706514@gmail.com">Email ↗</a>
+</div>
+</div>
+<div class="profile-wrapper">
+<img src="profile.png" alt="Vishwajeet Kumar" class="profile-photo">
+</div>
+</section>
+
+<section class="section container" id="about">
+<div class="section-kicker">01 — ABOUT ME</div>
+<div class="section-heading">
+<h2>Turning infrastructure<br><span class="gradient-text">into an advantage.</span></h2>
+<p>Practical engineering. Thoughtful automation. Reliable delivery.</p>
+</div>
+<div class="about-grid">
+<div class="about-card">
+<div class="big-number">4.6<span>+</span></div>
+<h3>Years of experience</h3>
+<p>Working across cloud, automation, containerization and deployment workflows.</p>
+</div>
+<div class="about-copy">
+<p class="lead">I'm a DevOps Engineer focused on building and maintaining cloud-native environments and dependable CI/CD workflows.</p>
+<p>My work spans infrastructure provisioning with Terraform, containerization with Docker, Kubernetes deployments, pipeline automation, monitoring and production troubleshooting. I enjoy collaborating with development teams to make releases smoother, safer and more repeatable.</p>
+<div class="about-facts">
+<div><small>FOCUS</small><b>Cloud & DevOps</b></div>
+<div><small>PLATFORMS</small><b>AWS · Azure</b></div>
+<div><small>LOCATION</small><b>India · Open to Pan-India</b></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section section-alt" id="skills">
+<div class="container">
+<div class="section-kicker">02 — TOOLKIT</div>
+<div class="section-heading">
+<h2>Tools I work <span class="gradient-text">with.</span></h2>
+<p>A practical toolkit for modern infrastructure and software delivery.</p>
+</div>
+<div class="skill-grid">
+<article class="skill-card"><div class="skill-icon">☁</div><h3>Cloud Platforms</h3><p>AWS · Microsoft Azure</p><div class="skill-bar"><i style="width:88%"></i></div></article>
+<article class="skill-card"><div class="skill-icon">▦</div><h3>Containers</h3><p>Docker · Kubernetes · Helm</p><div class="skill-bar"><i style="width:86%"></i></div></article>
+<article class="skill-card"><div class="skill-icon">⌘</div><h3>Infrastructure as Code</h3><p>Terraform · Ansible</p><div class="skill-bar"><i style="width:84%"></i></div></article>
+<article class="skill-card"><div class="skill-icon">⟳</div><h3>CI/CD & GitOps</h3><p>Jenkins · GitHub Actions · Harness · Argo CD</p><div class="skill-bar"><i style="width:87%"></i></div></article>
+<article class="skill-card"><div class="skill-icon">◉</div><h3>Monitoring</h3><p>Prometheus · Grafana · CloudWatch</p><div class="skill-bar"><i style="width:78%"></i></div></article>
+<article class="skill-card"><div class="skill-icon">⌁</div><h3>Programming & Scripting</h3><p>Java · Python · Bash</p><div class="skill-bar"><i style="width:82%"></i></div></article>
+<article class="skill-card"><div class="skill-icon">▤</div><h3>Databases</h3><p>SQL · MySQL</p><div class="skill-bar"><i style="width:76%"></i></div></article>
+<article class="skill-card"><div class="skill-icon">⌗</div><h3>Data Structures & Algorithms</h3><p>DSA · Problem Solving</p><div class="skill-bar"><i style="width:75%"></i></div></article>
+<article class="skill-card"><div class="skill-icon">⌁</div><h3>Operating Systems & Version Control</h3><p>Linux · Git · GitHub</p><div class="skill-bar"><i style="width:82%"></i></div></article>
+</div>
+</div>
+</section>
+
+<section class="section container" id="experience">
+<div class="section-kicker">03 — EXPERIENCE</div>
+<div class="section-heading">
+<h2>Where I've <span class="gradient-text">contributed.</span></h2>
+<p>Professional experience in DevOps engineering and cloud operations.</p>
+</div>
+<div class="timeline">
+<div class="timeline-dot"></div>
+<div class="experience-card">
+<div class="exp-top">
+<div><span class="exp-label">PROFESSIONAL EXPERIENCE</span><h3>DevOps Engineer</h3><p class="company">VZURE SOFTWARE NETWORK SOLUTION</p></div>
+<span class="date-pill">Oct 2022 – Present</span>
+</div>
+<ul>
+<li>Worked on CI/CD pipeline management and application release automation using Jenkins and GitHub Actions.</li>
+<li>Provisioned and managed AWS and Azure cloud infrastructure using Terraform.</li>
+<li>Containerized applications using Docker and supported Kubernetes deployments on EKS and AKS.</li>
+<li>Automated configuration management and deployment tasks using Ansible and scripting.</li>
+<li>Implemented monitoring and logging using Prometheus, Grafana and AWS CloudWatch.</li>
+<li>Integrated SonarQube and Trivy into CI/CD workflows for code quality and container security scanning.</li>
+<li>Troubleshot deployment failures, infrastructure issues and production incidents.</li>
+<li>Collaborated with development and QA teams to improve release reliability and delivery workflows.</li>
+</ul>
+<div class="tag-row">
+<span>AWS</span><span>Azure</span><span>Terraform</span><span>Ansible</span><span>Docker</span><span>Kubernetes</span><span>Jenkins</span><span>GitHub Actions</span><span>Prometheus</span><span>Grafana</span>
+</div>
+</div>
+
+<div class="timeline-dot"></div>
+<div class="experience-card">
+<div class="exp-top">
+<div><span class="exp-label">INTERNSHIP EXPERIENCE</span><h3>DevOps Engineer Intern</h3><p class="company">Triniti Corporation · Hyderabad, India</p></div>
+<span class="date-pill">Jul 2022 – Sep 2022</span>
+</div>
+<p>Worked on AWS cloud infrastructure, automation, CI/CD implementation and containerization as part of the DevOps team.</p>
+<ul>
+<li>Created and managed AWS EC2 instances and configured Linux/Ubuntu servers based on application requirements.</li>
+<li>Worked with AWS services including EC2, VPC, S3, IAM, RDS, CloudFormation, CloudWatch and ElastiCache.</li>
+<li>Managed IAM roles and permissions to support secure cloud infrastructure access.</li>
+<li>Implemented CI/CD pipelines using Jenkins, Docker and Kubernetes.</li>
+<li>Created Dockerfiles and built customized Docker images for application deployments.</li>
+<li>Developed Ansible playbooks to automate deployment and configuration management.</li>
+<li>Assisted in maintaining build and release processes and technical documentation.</li>
+<li>Gained practical experience in cloud infrastructure, containerization and DevOps automation.</li>
+</ul>
+<div class="tag-row">
+<span>AWS</span><span>EC2</span><span>VPC</span><span>S3</span><span>IAM</span><span>CloudFormation</span><span>Jenkins</span><span>Docker</span><span>Kubernetes</span><span>Ansible</span><span>Linux</span>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section section-alt" id="why-connect">
+<div class="container">
+<div class="section-kicker">04 — WHY CONNECT WITH ME</div>
+<div class="section-heading">
+<h2>Why Connect <span class="gradient-text">With Me?</span></h2>
+<p>Sharing practical DevOps knowledge, hands-on experience and continuous learning in cloud and automation.</p>
+</div>
+<div class="skill-grid">
+<article class="skill-card"><div class="skill-icon">☁</div><h3>DevOps & Cloud Insights</h3><p>Sharing practical knowledge and insights about AWS, Azure, Kubernetes, Docker, Terraform and modern DevOps practices.</p></article>
+<article class="skill-card"><div class="skill-icon">⚙</div><h3>Hands-on Projects</h3><p>Exploring real-world implementations covering cloud infrastructure, CI/CD pipelines, Kubernetes deployments and automation.</p></article>
+<article class="skill-card"><div class="skill-icon">⌘</div><h3>Automation & Best Practices</h3><p>Sharing useful tools, techniques and best practices to improve deployment workflows, infrastructure management and operational efficiency.</p></article>
+<article class="skill-card"><div class="skill-icon">↗</div><h3>Continuous Learning</h3><p>Continuously learning and exploring DevSecOps, GitOps, cloud-native technologies and emerging tools in the DevOps ecosystem.</p></article>
+</div>
+</div>
+</section>
+
+<section class="section section-alt" id="education">
+<div class="container">
+<div class="section-kicker">05 — EDUCATION & FOUNDATION</div>
+<div class="section-heading">
+<h2>My <span class="gradient-text">Education</span></h2>
+<p>Academic background and technical foundation.</p>
+</div>
+<div class="experience-card">
+<div class="exp-top">
+<div><span class="exp-label">BACHELOR'S DEGREE</span><h3>Bachelor of Technology</h3><p class="company">Computer Science & Engineering</p><p class="company">Orissa Engineering College</p></div>
+<span class="date-pill">Aug 2016 – Aug 2020</span>
+</div>
+<p class="company">Built a strong foundation in computer science, programming, operating systems, networking, databases, and software engineering.</p>
+</div>
+</div>
+</section>
+
+<section class="section section-alt" id="projects">
+<div class="container">
+<div class="section-kicker">06 — SELECTED WORK</div>
+<div class="section-heading">
+<h2>Projects that show<br><span class="gradient-text">how I build.</span></h2>
+<p>Representative project summaries. Add your repository and demo links before publishing.</p>
+</div>
+<div class="project-grid">
+<article class="project-card">
+<div class="project-art art-one"><span class="art-label">01 / CLOUD</span><div class="cloud-shape">☁</div><div class="art-caption">AWS · TERRAFORM · EKS</div></div>
+<div class="project-content">
+<h3>AWS Cloud Infrastructure & EKS Deployment</h3>
+<p>Infrastructure automation with Terraform and containerized application deployment to Amazon EKS using Kubernetes and Helm.</p>
+<div class="tag-row"><span>AWS</span><span>Terraform</span><span>EKS</span><span>Helm</span></div>
+<a class="project-link" href="https://github.com/vishwajeet937" target="_blank" rel="noopener noreferrer">Explore GitHub <span>↗</span></a>
+</div>
+</article>
+
+<article class="project-card">
+<div class="project-art art-two"><span class="art-label">02 / DELIVERY</span><div class="pipeline"><i></i><i></i><i></i><i></i><i></i></div><div class="art-caption">BUILD · TEST · DEPLOY</div></div>
+<div class="project-content">
+<h3>Automated CI/CD Pipeline</h3>
+<p>Pipeline workflow using Jenkins and GitHub Actions to automate build, validation, container image creation and deployment stages.</p>
+<div class="tag-row"><span>Jenkins</span><span>GitHub Actions</span><span>Docker</span><span>CI/CD</span></div>
+<a class="project-link" href="https://github.com/vishwajeet937" target="_blank" rel="noopener noreferrer">Explore GitHub <span>↗</span></a>
+</div>
+</article>
+
+<article class="project-card">
+<div class="project-art art-three"><span class="art-label">03 / SECURITY</span><div class="shield">◇</div><div class="art-caption">SHIFT LEFT SECURITY</div></div>
+<div class="project-content">
+<h3>DevSecOps Pipeline</h3>
+<p>Integrating code quality and container security checks into delivery workflows with tools such as SonarQube and Trivy.</p>
+<div class="tag-row"><span>SonarQube</span><span>Trivy</span><span>Docker</span><span>DevSecOps</span></div>
+<a class="project-link" href="https://github.com/vishwajeet937" target="_blank" rel="noopener noreferrer">Explore GitHub <span>↗</span></a>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section class="section container" id="contact">
+<div class="contact-panel">
+<div class="section-kicker">LET'S CONNECT</div>
+<h2>Let's Connect &amp; Collaborate</h2>
+<p>Interested in DevOps, cloud engineering, automation or building reliable infrastructure? Feel free to connect and exchange ideas. I'm open to discussing opportunities and collaborating on technology projects.</p>
+<div class="contact-actions">
+<a class="btn btn-primary" href="mailto:vishwajeetkumar706514@gmail.com">Email Me</a>
+<a class="btn btn-ghost" href="tel:+919570381226">Call Me</a>
+<a class="btn btn-ghost" href="https://www.linkedin.com/in/vishwajeet-kumar-devops/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+</div>
+<div class="contact-email">
+<p>Email: vishwajeetkumar706514@gmail.com</p>
+<p>Phone: +91 9570381226</p>
+<p>LinkedIn: <a href="https://www.linkedin.com/in/vishwajeet-kumar-devops/" target="_blank" rel="noopener noreferrer">Connect with me</a></p>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="footer container">
+<a class="brand" href="#home">
+<span class="brand-mark">VK</span>
+<span>Vishwajeet <span class="accent">Portfolio.</span></span>
+</a>
+<span>Designed &amp; built with care · © <span id="year"></span> Vishwajeet Kumar</span>
+<a href="#home">Back to top ↑</a>
+</footer>
+
+<script src="script.js"></script>
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+document.querySelectorAll('.nav-links a[href^="#"]').forEach(link => {
+link.addEventListener('click', function(e) {
+const target = document.querySelector(this.getAttribute('href'));
+if (target) {
+e.preventDefault();
+target.scrollIntoView({behavior: 'smooth', block: 'start'});
+}
+});
+});
+</script>
 
 </body>
 </html>
