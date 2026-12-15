@@ -1,1045 +1,811 @@
 
-* {
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    margin: 0;
-    background: #080d18;
-    color: #edf3ff;
-    font-family: "DM Sans", sans-serif;
-    line-height: 1.65;
-    overflow-x: hidden;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
-}
-
-.container {
-    width: min(1140px, calc(100% - 48px));
-    margin: auto;
-}
-
-.accent {
-    color: #55d6ff;
-}
-
-.gradient-text {
-    background: linear-gradient(100deg, #72e2ff, #9b8cff 75%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-}
-
-.muted {
-    color: #58657b;
-}
-
-.ambient {
-    position: absolute;
-    width: 440px;
-    height: 440px;
-    border-radius: 50%;
-    filter: blur(110px);
-    opacity: .15;
-    pointer-events: none;
-}
-
-.ambient-one {
-    background: #007bff;
-    top: 100px;
-    left: -220px;
-}
-
-.ambient-two {
-    background: #704bff;
-    top: 550px;
-    right: -240px;
-}
-
-/* NAVIGATION */
-
-.nav-wrap {
-    position: sticky;
-    top: 0;
-    z-index: 20;
-    background: rgba(8, 13, 24, .82);
-    backdrop-filter: blur(18px);
-    border-bottom: 1px solid #ffffff0d;
-}
-
-.nav {
-    height: 78px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.brand {
-    display: flex;
-    align-items: center;
-    gap: 11px;
-    font: 700 18px "Space Grotesk";
-    letter-spacing: -.5px;
-}
-
-.brand-mark {
-    width: 36px;
-    height: 36px;
-    border: 1px solid #53d4ff;
-    border-radius: 11px;
-    display: grid;
-    place-items: center;
-    color: #68ddff;
-    font-size: 13px;
-    background: #10263a;
-}
-
-.nav-links {
-    display: flex;
-    align-items: center;
-    gap: 34px;
-    color: #aab7cb;
-    font-size: 13px;
-}
-
-.nav-links a:hover,
-.socials a:hover {
-    color: #65dfff;
-}
-
-.nav-cta {
-    border: 1px solid #29465f;
-    border-radius: 30px;
-    padding: 10px 16px;
-    color: #eaf8ff;
-}
-
-.nav-cta span {
-    color: #61d9ff;
-}
-
-.menu-toggle {
-    display: none;
-    background: none;
-    border: 0;
-    color: white;
-    font-size: 24px;
-}
-
-/* HERO SECTION */
-
-.hero {
-    min-height: 560px;
-    display: grid;
-    grid-template-columns: 1.05fr .95fr;
-    align-items: center;
-    position: relative;
-    padding-top: 35px;
-    padding-bottom: 30px;
-}
-
-.hero-copy {
-    position: relative;
-    z-index: 2;
-}
-
-.eyebrow,
-.section-kicker {
-    font-size: 10px;
-    letter-spacing: 2px;
-    color: #75dfff;
-    font-weight: 700;
-}
-
-.eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    border: 1px solid #29455e;
-    background: #0e1c2b;
-    padding: 9px 13px;
-    border-radius: 30px;
-}
-
-.pulse {
-    width: 7px;
-    height: 7px;
-    background: #5ee4ad;
-    border-radius: 50%;
-    box-shadow: 0 0 0 5px #5ee4ad1a;
-    display: inline-block;
-}
-
-.hello {
-    margin: 30px 0 0;
-    color: #9eacc0;
-    font-size: 19px;
-}
-
-.hero h1 {
-    font: 700 clamp(48px, 6vw, 76px)/1.05 "Space Grotesk";
-    letter-spacing: -4px;
-    margin: 5px 0 14px;
-}
-
-.hero h2 {
-    font: 500 20px "Space Grotesk";
-    color: #c5d3e7;
-    margin: 0;
-}
-
-.hero-text {
-    max-width: 500px;
-    color: #94a4ba;
-    font-size: 15px;
-    margin: 23px 0;
-}
-
-.hero-tags,
-.tag-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-.hero-tags span,
-.tag-row span {
-    font-size: 10px;
-    color: #9db5cb;
-    border: 1px solid #26384e;
-    background: #101b2a;
-    border-radius: 20px;
-    padding: 5px 10px;
-}
-
-.hero-actions,
-.contact-actions {
-    display: flex;
-    gap: 12px;
-    margin-top: 28px;
-    flex-wrap: wrap;
-}
-
-.btn {
-    padding: 12px 19px;
-    border-radius: 8px;
-    font-size: 12px;
-    font-weight: 700;
-    display: inline-flex;
-    gap: 16px;
-    align-items: center;
-    transition: .2s;
-}
-
-.btn:hover {
-    transform: translateY(-2px);
-}
-
-.btn-primary {
-    background: linear-gradient(100deg, #48c9ed, #788aff);
-    color: #07111f;
-    box-shadow: 0 8px 30px #43bfe52b;
-}
-
-.btn-ghost {
-    border: 1px solid #35445b;
-    color: #d9e4f5;
-}
-
-.socials {
-    display: flex;
-    gap: 24px;
-    margin-top: 25px;
-    color: #7f91a9;
-    font-size: 11px;
-}
-
-/* PROFILE IMAGE */
-
-.profile-wrapper {
-    width: 420px;
-    height: 420px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    justify-self: center;
-    position: relative;
-    z-index: 2;
-}
-
-.profile-photo {
-    width: 420px;
-    height: 420px;
-    object-fit: cover;
-    border-radius: 50%;
-}
-
-/* HERO VISUAL */
-
-.hero-visual {
-    display: none;
-}
-
-.terminal {
-    width: min(430px, 100%);
-    position: relative;
-    z-index: 2;
-    background: #0c1523;
-    border: 1px solid #29415b;
-    border-radius: 14px;
-    box-shadow: 0 30px 90px #0008, 0 0 60px #367eff17;
-    overflow: hidden;
-    transform: rotate(2deg);
-}
-
-.terminal-top {
-    height: 46px;
-    background: #111e2d;
-    border-bottom: 1px solid #26384d;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 17px;
-    color: #71849b;
-    font-size: 10px;
-}
-
-.dots {
-    display: flex;
-    gap: 5px;
-}
-
-.dots i {
-    width: 7px;
-    height: 7px;
-    border-radius: 50%;
-    background: #ff6d76;
-}
-
-.dots i:nth-child(2) {
-    background: #ffc65e;
-}
-
-.dots i:nth-child(3) {
-    background: #55d79d;
-}
-
-.terminal-body {
-    padding: 24px 25px 20px;
-    font: 12px/2 "Space Grotesk";
-    color: #c5d3e5;
-}
-
-.line-no {
-    display: inline-block;
-    width: 28px;
-    color: #4b5e76;
-    font-weight: 400;
-}
-
-.code-purple {
-    color: #c29aff;
-}
-
-.code-blue {
-    color: #7bdcff;
-}
-
-.code-green {
-    color: #68dfa9;
-}
-
-.terminal-status {
-    border-top: 1px solid #24364a;
-    margin-top: 15px;
-    padding-top: 13px;
-    color: #8193a9;
-    font: 10px "DM Sans";
-}
-
-.terminal-status strong {
-    color: #68dfa9;
-}
-
-.terminal-status .pulse {
-    margin-right: 7px;
-}
-
-.orbit {
-    position: absolute;
-    border: 1px solid #29405a;
-    border-radius: 50%;
-    transform: rotate(-25deg);
-}
-
-.orbit-a {
-    width: 500px;
-    height: 270px;
-}
-
-.orbit-b {
-    width: 430px;
-    height: 360px;
-    transform: rotate(55deg);
-    border-color: #253c57;
-}
-
-.float-card {
-    position: absolute;
-    z-index: 3;
-    display: flex;
-    gap: 10px;
-    align-items: center;
-    padding: 12px 15px;
-    border: 1px solid #2b4660;
-    background: #101d2c;
-    border-radius: 10px;
-    box-shadow: 0 12px 40px #0006;
-}
-
-.float-card b,
-.float-card small {
-    display: block;
-}
-
-.float-card b {
-    font-size: 11px;
-}
-
-.float-card small {
-    font-size: 9px;
-    color: #8ea2bb;
-}
-
-.float-icon {
-    font-size: 22px;
-    color: #64d8ff;
-}
-
-.float-aws {
-    top: 45px;
-    right: 0;
-}
-
-.float-k8s {
-    bottom: 45px;
-    left: 0;
-}
-
-.hero-glow {
-    position: absolute;
-    width: 260px;
-    height: 260px;
-    background: #2869ff;
-    filter: blur(110px);
-    opacity: .2;
-}
-
-.hero-bottom {
-    display: none;
-}
-
-.scroll-line {
-    height: 1px;
-    width: 70px;
-    background: #344b63;
-}
-
-/* COMMON SECTIONS */
-
-.section {
-    padding-top: 55px;
-    padding-bottom: 75px;
-}
-
-.section-kicker {
-    margin-bottom: 20px;
-}
-
-.section-heading {
-    display: flex;
-    justify-content: space-between;
-    align-items: end;
-    gap: 30px;
-    margin-bottom: 48px;
-}
-
-.section-heading h2,
-.contact-panel h2 {
-    font: 700 clamp(34px, 4vw, 49px)/1.12 "Space Grotesk";
-    letter-spacing: -2px;
-    margin: 0;
-}
-
-.section-heading > p {
-    max-width: 320px;
-    color: #8293aa;
-    font-size: 12px;
-    margin: 0 0 5px;
-}
-
-.about-grid {
-    display: grid;
-    grid-template-columns: .75fr 1.25fr;
-    gap: 70px;
-}
-
-.about-card {
-    background: linear-gradient(145deg, #12283a, #0c1725);
-    border: 1px solid #29455d;
-    border-radius: 14px;
-    padding: 34px;
-    min-height: 220px;
-}
-
-.big-number {
-    font: 700 65px "Space Grotesk";
-    color: #7be1ff;
-    letter-spacing: -4px;
-}
-
-.big-number span {
-    font-size: 35px;
-}
-
-.about-card h3 {
-    margin: 0;
-    font: 600 17px "Space Grotesk";
-}
-
-.about-card p,
-.about-copy p {
-    color: #91a2b8;
-    font-size: 13px;
-}
-
-.about-copy .lead {
-    font: 500 18px/1.6 "Space Grotesk";
-    color: #e3edf9;
-    margin-top: 0;
-}
-
-.about-facts {
-    display: flex;
-    gap: 35px;
-    margin-top: 28px;
-    flex-wrap: wrap;
-}
-
-.about-facts small,
-.about-facts b {
-    display: block;
-}
-
-.about-facts small {
-    font-size: 9px;
-    letter-spacing: 1.5px;
-    color: #6e849d;
-}
-
-.about-facts b {
-    font-size: 11px;
-    margin-top: 5px;
-}
-
-/* SKILLS */
-
-.section-alt {
-    background: #0b1320;
-    border-top: 1px solid #ffffff08;
-    border-bottom: 1px solid #ffffff08;
-}
-
-.skill-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 14px;
-}
-
-.skill-card {
-    background: #0e1a29;
-    border: 1px solid #21364c;
-    border-radius: 12px;
-    padding: 25px;
-    transition: .2s;
-}
-
-.skill-card:hover,
-.project-card:hover {
-    transform: translateY(-4px);
-    border-color: #3f7896;
-}
-
-.skill-icon {
-    font-size: 23px;
-    color: #70dfff;
-    margin-bottom: 18px;
-}
-
-.skill-card h3 {
-    font: 600 15px "Space Grotesk";
-    margin: 0;
-}
-
-.skill-card p {
-    font-size: 11px;
-    color: #8da0b8;
-    min-height: 34px;
-}
-
-.skill-bar {
-    height: 3px;
-    background: #23364a;
-    border-radius: 5px;
-    margin-top: 20px;
-}
-
-.skill-bar i {
-    height: 100%;
-    display: block;
-    background: linear-gradient(90deg, #45c8e8, #9a8aff);
-    border-radius: 5px;
-}
-
-/* EXPERIENCE */
-
-.timeline {
-    position: relative;
-    padding-left: 25px;
-    border-left: 1px solid #29445d;
-    margin-left: 8px;
-}
-
-.timeline-dot {
-    position: absolute;
-    left: -5px;
-    top: 32px;
-    width: 9px;
-    height: 9px;
-    border-radius: 50%;
-    background: #64d9ff;
-    box-shadow: 0 0 0 6px #64d9ff19;
-}
-
-.experience-card {
-    border: 1px solid #263c53;
-    background: #0d1928;
-    border-radius: 13px;
-    padding: 30px;
-}
-
-.exp-top {
-    display: flex;
-    justify-content: space-between;
-    gap: 20px;
-    align-items: start;
-}
-
-.exp-label {
-    font-size: 9px;
-    letter-spacing: 1.5px;
-    color: #70dfff;
-}
-
-.experience-card h3 {
-    font: 600 22px "Space Grotesk";
-    margin: 5px 0;
-}
-
-.company {
-    font-size: 12px;
-    color: #9baec4;
-    margin: 0;
-}
-
-.date-pill {
-    border: 1px solid #31475e;
-    border-radius: 30px;
-    padding: 7px 12px;
-    color: #a9bad0;
-    font-size: 10px;
-    white-space: nowrap;
-}
-
-.experience-card ul {
-    padding-left: 18px;
-    color: #9aabc0;
-    font-size: 12px;
-    line-height: 2;
-    margin: 25px 0;
-}
-
-.experience-card li::marker {
-    color: #65d9ff;
-}
-
-/* PROJECTS */
-
-.project-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 17px;
-}
-
-.project-card {
-    background: #0d1928;
-    border: 1px solid #24394f;
-    border-radius: 13px;
-    overflow: hidden;
-    transition: .2s;
-}
-
-.project-art {
-    height: 175px;
-    position: relative;
-    overflow: hidden;
-    display: grid;
-    place-items: center;
-}
-
-.art-one {
-    background: radial-gradient(circle at 50% 45%, #174c72, #10283c 65%, #0e1b2c);
-}
-
-.art-two {
-    background: radial-gradient(circle at 50% 45%, #37316c, #1c2046 65%, #121c31);
-}
-
-.art-three {
-    background: radial-gradient(circle at 50% 45%, #155b60, #102d3c 65%, #101d2c);
-}
-
-.art-label {
-    position: absolute;
-    top: 15px;
-    left: 17px;
-    font-size: 9px;
-    letter-spacing: 1.5px;
-    color: #b4d6e9;
-}
-
-.art-caption {
-    position: absolute;
-    bottom: 14px;
-    font-size: 9px;
-    letter-spacing: 2px;
-    color: #a5c5d9;
-}
-
-.cloud-shape {
-    font-size: 72px;
-    color: #8ae4ff;
-    text-shadow: 0 0 35px #4fc7ff99;
-}
-
-.pipeline {
-    display: flex;
-    gap: 10px;
-    align-items: center;
-}
-
-.pipeline i {
-    width: 28px;
-    height: 28px;
-    border: 1px solid #b9aaff;
-    border-radius: 8px;
-    display: block;
-    position: relative;
-}
-
-.pipeline i:not(:last-child):after {
-    content: "";
-    position: absolute;
-    width: 10px;
-    height: 1px;
-    background: #a99cff;
-    right: -11px;
-    top: 13px;
-}
-
-.pipeline i:nth-child(2),
-.pipeline i:nth-child(4) {
-    background: #776be733;
-}
-
-.shield {
-    font-size: 90px;
-    color: #7de9cb;
-    text-shadow: 0 0 35px #52dcb788;
-}
-
-.project-content {
-    padding: 22px;
-}
-
-.project-content h3 {
-    font: 600 16px/1.4 "Space Grotesk";
-    margin: 0 0 10px;
-}
-
-.project-content p {
-    font-size: 11px;
-    color: #91a3b9;
-    min-height: 70px;
-}
-
-.project-content .tag-row {
-    margin: 17px 0;
-}
-
-.project-link {
-    display: flex;
-    justify-content: space-between;
-    border-top: 1px solid #23374c;
-    padding-top: 15px;
-    font-size: 11px;
-    color: #7cddff;
-}
-
-/* CONTACT */
-
-.contact-panel {
-    padding: 60px;
-    border: 1px solid #2a4a64;
-    border-radius: 17px;
-    background: radial-gradient(ellipse at 80% 0%, #203b5b 0%, transparent 50%), #0e1b2b;
-}
-
-.contact-panel h2 {
-    font-size: clamp(38px, 5vw, 58px);
-}
-
-.contact-panel > p {
-    color: #9aacc1;
-    font-size: 13px;
-    margin: 22px 0;
-}
-
-.contact-email {
-    margin-top: 28px;
-    color: #8ca3ba;
-    font-size: 11px;
-}
-
-/* FOOTER */
-
-.footer {
-    min-height: 90px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-    color: #71839a;
-    font-size: 10px;
-    border-top: 1px solid #ffffff0c;
-}
-
-.footer .brand {
-    color: #eaf2fc;
-    font-size: 14px;
-}
-
-.footer .brand-mark {
-    width: 29px;
-    height: 29px;
-}
-
-.footer > a:last-child {
-    color: #8ddfff;
-}
-
-/* TABLET */
-
-@media (max-width: 850px) {
-
-    .hero {
-        grid-template-columns: 1fr;
-        padding-top: 55px;
-        padding-bottom: 25px;
-        min-height: auto;
-    }
-
-    .hero-visual {
-        display: none;
-    }
-
-    .profile-wrapper {
-        width: 320px;
-        height: 320px;
-        margin: 30px auto 0;
-    }
-
-    .profile-photo {
-        width: 320px;
-        height: 320px;
-    }
-
-    .hero-copy {
-        max-width: 650px;
-    }
-
-    .section-heading {
-        display: block;
-    }
-
-    .section-heading > p {
-        margin-top: 18px;
-    }
-
-    .about-grid {
-        gap: 25px;
-    }
-
-    .project-grid {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .float-aws {
-        right: 5%;
-    }
-
-    .float-k8s {
-        left: 5%;
-    }
-}
-
-/* MOBILE */
-
-@media (max-width: 620px) {
-
-    .container {
-        width: min(100% - 34px, 1140px);
-    }
-
-    .nav {
-        height: 68px;
-    }
-
-    .menu-toggle {
-        display: block;
-    }
-
-    .nav-links {
-        display: none;
-        position: absolute;
-        top: 68px;
-        left: 0;
-        right: 0;
-        padding: 20px 24px 25px;
-        background: #0b1421;
-        border-bottom: 1px solid #263a50;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 18px;
-    }
-
-    .nav-links.open {
-        display: flex;
-    }
-
-    .hero {
-        padding-top: 40px;
-        min-height: auto;
-        padding-bottom: 20px;
-    }
-
-    .hero h1 {
-        font-size: 53px;
-        letter-spacing: -3px;
-    }
-
-    .hero h2 {
-        font-size: 17px;
-    }
-
-    .hero-text {
-        font-size: 13px;
-    }
-
-    .profile-wrapper {
-        width: 260px;
-        height: 260px;
-        margin: 25px auto 0;
-    }
-
-    .profile-photo {
-        width: 260px;
-        height: 260px;
-    }
-
-    .hero-visual {
-        display: none;
-    }
-
-    .section {
-        padding-top: 40px;
-        padding-bottom: 55px;
-    }
-
-    .section-heading {
-        margin-bottom: 32px;
-    }
-
-    .section-heading h2 {
-        font-size: 37px;
-    }
-
-    .about-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .about-card {
-        min-height: 180px;
-    }
-
-    .skill-grid,
-    .project-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .skill-card {
-        padding: 21px;
-    }
-
-    .exp-top {
-        display: block;
-    }
-
-    .date-pill {
-        display: inline-block;
-        margin-top: 15px;
-    }
-
-    .experience-card {
-        padding: 22px;
-    }
-
-    .contact-panel {
-        padding: 30px 22px;
-    }
-
-    .contact-panel h2 {
-        font-size: 39px;
-    }
-
-    .footer {
-        padding: 22px 0;
-        flex-wrap: wrap;
-    }
-
-    .footer > span {
-        order: 3;
-        width: 100%;
-    }
-
-    .hero-bottom {
-        display: none;
-    }
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Vishwajeet Kumar — DevOps Engineer specializing in AWS, Azure, Kubernetes, Terraform and CI/CD.">
+
+    <meta name="keywords" content="Vishwajeet Kumar, DevOps Engineer, AWS, Azure, Kubernetes, Terraform, Docker, Jenkins, CI/CD">
+
+    <meta name="author" content="Vishwajeet Kumar">
+
+    <title>Vishwajeet Kumar | DevOps Engineer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <!-- NAVIGATION -->
+    <header class="nav-wrap">
+        <nav class="nav container">
+
+            <a class="brand" href="#home">
+                <span class="brand-mark">VK</span>
+                <span>Vishwajeet <span class="accent">Portfolio.</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#why-connect">Why Connect</a>
+                <a href="#education">Education</a>
+                <a href="#projects">Projects</a>
+
+                <a href="#contact" class="nav-cta">
+                    Let's connect <span>↗</span>
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero container" id="home">
+
+            <div class="hero-copy">
+
+                <div class="eyebrow">
+                    <span class="pulse"></span>
+                    OPEN TO DEVOPS / CLOUD OPPORTUNITIES
+                </div>
+
+                <p class="hello">Hello, I'm</p>
+
+                <h1>
+                    Vishwajeet <span class="gradient-text">Kumar</span>
+                </h1>
+
+                <h2>
+                    DevOps Engineer <span class="muted">|</span> Cloud & Automation
+                </h2>
+
+                <p class="hero-text">
+                    I build reliable cloud infrastructure, automate delivery pipelines,
+                    and help teams ship applications with confidence.
+                </p>
+
+                <div class="hero-tags">
+                    <span>AWS</span>
+                    <span>Azure</span>
+                    <span>Kubernetes</span>
+                    <span>Terraform</span>
+                    <span>CI/CD</span>
+                </div>
+
+                <div class="hero-actions">
+
+                    <a class="btn btn-primary" href="#projects">
+                        Explore my work <span>↘</span>
+                    </a>
+
+                    <a class="btn btn-ghost" href="mailto:vishwajeetkumar706514@gmail.com">
+                        Contact me
+                    </a>
+
+                </div>
+
+                <div class="socials">
+
+                    <a href="https://www.linkedin.com/in/vishwajeet-kumar-devops/" target="_blank" rel="noopener noreferrer">
+                        LinkedIn ↗
+                    </a>
+
+                    <a href="https://github.com/vishwajeet937" target="_blank" rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+
+                    <a href="mailto:vishwajeetkumar706514@gmail.com">
+                        Email ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- PROFILE IMAGE -->
+            <div class="profile-wrapper">
+
+                <img
+                    src="profile.png"
+                    alt="Vishwajeet Kumar - DevOps Engineer"
+                    class="profile-photo"
+                >
+
+            </div>
+
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="section container" id="about">
+
+            <div class="section-kicker">01 — ABOUT ME</div>
+
+            <div class="section-heading">
+
+                <h2>
+                    Turning infrastructure<br>
+                    <span class="gradient-text">into an advantage.</span>
+                </h2>
+
+                <p>
+                    Practical engineering. Thoughtful automation. Reliable delivery.
+                </p>
+
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-card">
+
+                    <div class="big-number">4.6<span>+</span></div>
+
+                    <h3>Years of experience</h3>
+
+                    <p>
+                        Working across cloud, automation, containerization
+                        and deployment workflows.
+                    </p>
+
+                </div>
+
+                <div class="about-copy">
+
+                    <p class="lead">
+                        I'm a DevOps Engineer focused on building and maintaining
+                        cloud-native environments and dependable CI/CD workflows.
+                    </p>
+
+                    <p>
+                        My work spans infrastructure provisioning with Terraform,
+                        containerization with Docker, Kubernetes deployments,
+                        pipeline automation, monitoring and production troubleshooting.
+                        I enjoy collaborating with development teams to make releases
+                        smoother, safer and more repeatable.
+                    </p>
+
+                    <div class="about-facts">
+
+                        <div>
+                            <small>FOCUS</small>
+                            <b>Cloud & DevOps</b>
+                        </div>
+
+                        <div>
+                            <small>PLATFORMS</small>
+                            <b>AWS · Azure</b>
+                        </div>
+
+                        <div>
+                            <small>LOCATION</small>
+                            <b>India · Open to Pan-India</b>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SKILLS SECTION -->
+        <section class="section section-alt" id="skills">
+
+            <div class="container">
+
+                <div class="section-kicker">02 — TOOLKIT</div>
+
+                <div class="section-heading">
+
+                    <h2>
+                        Tools I work <span class="gradient-text">with.</span>
+                    </h2>
+
+                    <p>
+                        A practical toolkit for modern infrastructure and software delivery.
+                    </p>
+
+                </div>
+
+                <div class="skill-grid">
+
+                    <article class="skill-card">
+                        <div class="skill-icon">☁</div>
+                        <h3>Cloud Platforms</h3>
+                        <p>AWS · Microsoft Azure</p>
+                        <div class="skill-bar"><i style="width:88%"></i></div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">▦</div>
+                        <h3>Containers</h3>
+                        <p>Docker · Kubernetes · Helm</p>
+                        <div class="skill-bar"><i style="width:86%"></i></div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">⌘</div>
+                        <h3>Infrastructure as Code</h3>
+                        <p>Terraform · Ansible</p>
+                        <div class="skill-bar"><i style="width:84%"></i></div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">⟳</div>
+                        <h3>CI/CD & GitOps</h3>
+                        <p>Jenkins · GitHub Actions · Harness · Argo CD</p>
+                        <div class="skill-bar"><i style="width:87%"></i></div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">◉</div>
+                        <h3>Monitoring</h3>
+                        <p>Prometheus · Grafana · CloudWatch</p>
+                        <div class="skill-bar"><i style="width:78%"></i></div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">⌁</div>
+                        <h3>Programming & Scripting</h3>
+                        <p>Java · Python · Bash</p>
+                        <div class="skill-bar"><i style="width:82%"></i></div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">▤</div>
+                        <h3>Databases</h3>
+                        <p>SQL · MySQL</p>
+                        <div class="skill-bar"><i style="width:76%"></i></div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">⌗</div>
+                        <h3>Data Structures & Algorithms</h3>
+                        <p>DSA · Problem Solving</p>
+                        <div class="skill-bar"><i style="width:75%"></i></div>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">⌁</div>
+                        <h3>Operating Systems & Version Control</h3>
+                        <p>Linux · Git · GitHub</p>
+                        <div class="skill-bar"><i style="width:82%"></i></div>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- EXPERIENCE SECTION -->
+        <section class="section container" id="experience">
+
+            <div class="section-kicker">03 — EXPERIENCE</div>
+
+            <div class="section-heading">
+
+                <h2>
+                    Where I've <span class="gradient-text">contributed.</span>
+                </h2>
+
+                <p>
+                    Professional experience in DevOps engineering and cloud operations.
+                </p>
+
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-dot"></div>
+
+                <div class="experience-card">
+
+                    <div class="exp-top">
+
+                        <div>
+                            <span class="exp-label">PROFESSIONAL EXPERIENCE</span>
+                            <h3>DevOps Engineer</h3>
+                            <p class="company">VZURE SOFTWARE NETWORK SOLUTION</p>
+                        </div>
+
+                        <span class="date-pill">Oct 2022 – Present</span>
+
+                    </div>
+
+                    <ul>
+                        <li>Worked on CI/CD pipeline management and application release automation using Jenkins and GitHub Actions.</li>
+                        <li>Provisioned and managed AWS and Azure cloud infrastructure using Terraform.</li>
+                        <li>Containerized applications using Docker and supported Kubernetes deployments on EKS and AKS.</li>
+                        <li>Automated configuration management and deployment tasks using Ansible and scripting.</li>
+                        <li>Implemented monitoring and logging using Prometheus, Grafana and AWS CloudWatch.</li>
+                        <li>Integrated SonarQube and Trivy into CI/CD workflows for code quality and container security scanning.</li>
+                        <li>Troubleshot deployment failures, infrastructure issues and production incidents.</li>
+                        <li>Collaborated with development and QA teams to improve release reliability and delivery workflows.</li>
+                    </ul>
+
+                    <div class="tag-row">
+                        <span>AWS</span>
+                        <span>Azure</span>
+                        <span>Terraform</span>
+                        <span>Ansible</span>
+                        <span>Docker</span>
+                        <span>Kubernetes</span>
+                        <span>Jenkins</span>
+                        <span>GitHub Actions</span>
+                        <span>Prometheus</span>
+                        <span>Grafana</span>
+                    </div>
+
+                </div>
+
+                <div class="timeline-dot"></div>
+
+                <div class="experience-card">
+
+                    <div class="exp-top">
+
+                        <div>
+                            <span class="exp-label">INTERNSHIP EXPERIENCE</span>
+                            <h3>DevOps Engineer Intern</h3>
+                            <p class="company">Triniti Corporation · Hyderabad, India</p>
+                        </div>
+
+                        <span class="date-pill">Jul 2022 – Sep 2022</span>
+
+                    </div>
+
+                    <p>
+                        Worked on AWS cloud infrastructure, automation, CI/CD implementation
+                        and containerization as part of the DevOps team.
+                    </p>
+
+                    <ul>
+                        <li>Created and managed AWS EC2 instances and configured Linux/Ubuntu servers based on application requirements.</li>
+                        <li>Worked with AWS services including EC2, VPC, S3, IAM, RDS, CloudFormation, CloudWatch and ElastiCache.</li>
+                        <li>Managed IAM roles and permissions to support secure cloud infrastructure access.</li>
+                        <li>Implemented CI/CD pipelines using Jenkins, Docker and Kubernetes.</li>
+                        <li>Created Dockerfiles and built customized Docker images for application deployments.</li>
+                        <li>Developed Ansible playbooks to automate deployment and configuration management.</li>
+                        <li>Assisted in maintaining build and release processes and technical documentation.</li>
+                        <li>Gained practical experience in cloud infrastructure, containerization and DevOps automation.</li>
+                    </ul>
+
+                    <div class="tag-row">
+                        <span>AWS</span>
+                        <span>EC2</span>
+                        <span>VPC</span>
+                        <span>S3</span>
+                        <span>IAM</span>
+                        <span>CloudFormation</span>
+                        <span>Jenkins</span>
+                        <span>Docker</span>
+                        <span>Kubernetes</span>
+                        <span>Ansible</span>
+                        <span>Linux</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- WHY CONNECT SECTION -->
+        <section class="section section-alt" id="why-connect">
+
+            <div class="container">
+
+                <div class="section-kicker">04 — WHY CONNECT WITH ME</div>
+
+                <div class="section-heading">
+
+                    <h2>
+                        Why Connect <span class="gradient-text">With Me?</span>
+                    </h2>
+
+                    <p>
+                        Sharing practical DevOps knowledge, hands-on experience
+                        and continuous learning in cloud and automation.
+                    </p>
+
+                </div>
+
+                <div class="skill-grid">
+
+                    <article class="skill-card">
+                        <div class="skill-icon">☁</div>
+                        <h3>DevOps & Cloud Insights</h3>
+                        <p>
+                            Sharing practical knowledge and insights about AWS,
+                            Azure, Kubernetes, Docker, Terraform and modern
+                            DevOps practices.
+                        </p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">⚙</div>
+                        <h3>Hands-on Projects</h3>
+                        <p>
+                            Exploring real-world implementations covering cloud
+                            infrastructure, CI/CD pipelines, Kubernetes deployments
+                            and automation.
+                        </p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">⌘</div>
+                        <h3>Automation & Best Practices</h3>
+                        <p>
+                            Sharing useful tools, techniques and best practices
+                            to improve deployment workflows, infrastructure
+                            management and operational efficiency.
+                        </p>
+                    </article>
+
+                    <article class="skill-card">
+                        <div class="skill-icon">↗</div>
+                        <h3>Continuous Learning</h3>
+                        <p>
+                            Continuously learning and exploring DevSecOps,
+                            GitOps, cloud-native technologies and emerging
+                            tools in the DevOps ecosystem.
+                        </p>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- EDUCATION SECTION -->
+        <section class="section section-alt" id="education">
+
+            <div class="container">
+
+                <div class="section-kicker">05 — EDUCATION & FOUNDATION</div>
+
+                <div class="section-heading">
+
+                    <h2>
+                        My <span class="gradient-text">Education</span>
+                    </h2>
+
+                    <p>
+                        Academic background and technical foundation.
+                    </p>
+
+                </div>
+
+                <div class="experience-card">
+
+                    <div class="exp-top">
+
+                        <div>
+                            <span class="exp-label">BACHELOR'S DEGREE</span>
+                            <h3>Bachelor of Technology</h3>
+                            <p class="company">Computer Science & Engineering</p>
+                            <p class="company">Orissa Engineering College</p>
+                        </div>
+
+                        <span class="date-pill">Aug 2016 – Aug 2020</span>
+
+                    </div>
+
+                    <p class="company">
+                        Built a strong foundation in computer science,
+                        programming, operating systems, networking,
+                        databases, and software engineering.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="section section-alt" id="projects">
+
+            <div class="container">
+
+                <div class="section-kicker">06 — SELECTED WORK</div>
+
+                <div class="section-heading">
+
+                    <h2>
+                        Projects that show<br>
+                        <span class="gradient-text">how I build.</span>
+                    </h2>
+
+                    <p>
+                        Representative project summaries. Explore my GitHub
+                        profile for code and hands-on work.
+                    </p>
+
+                </div>
+
+                <div class="project-grid">
+
+                    <!-- PROJECT 1 -->
+                    <article class="project-card">
+
+                        <div class="project-art art-one">
+
+                            <span class="art-label">01 / CLOUD</span>
+
+                            <div class="cloud-shape">☁</div>
+
+                            <div class="art-caption">
+                                AWS · TERRAFORM · EKS
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <h3>AWS Cloud Infrastructure & EKS Deployment</h3>
+
+                            <p>
+                                Infrastructure automation with Terraform and
+                                containerized application deployment to Amazon EKS
+                                using Kubernetes and Helm.
+                            </p>
+
+                            <div class="tag-row">
+                                <span>AWS</span>
+                                <span>Terraform</span>
+                                <span>EKS</span>
+                                <span>Helm</span>
+                            </div>
+
+                            <a class="project-link" href="https://github.com/vishwajeet937" target="_blank" rel="noopener noreferrer">
+                                Explore GitHub <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- PROJECT 2 -->
+                    <article class="project-card">
+
+                        <div class="project-art art-two">
+
+                            <span class="art-label">02 / DELIVERY</span>
+
+                            <div class="pipeline">
+                                <i></i><i></i><i></i><i></i><i></i>
+                            </div>
+
+                            <div class="art-caption">
+                                BUILD · TEST · DEPLOY
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <h3>Automated CI/CD Pipeline</h3>
+
+                            <p>
+                                Pipeline workflow using Jenkins and GitHub Actions
+                                to automate build, validation, container image creation
+                                and deployment stages.
+                            </p>
+
+                            <div class="tag-row">
+                                <span>Jenkins</span>
+                                <span>GitHub Actions</span>
+                                <span>Docker</span>
+                                <span>CI/CD</span>
+                            </div>
+
+                            <a class="project-link" href="https://github.com/vishwajeet937" target="_blank" rel="noopener noreferrer">
+                                Explore GitHub <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <!-- PROJECT 3 -->
+                    <article class="project-card">
+
+                        <div class="project-art art-three">
+
+                            <span class="art-label">03 / SECURITY</span>
+
+                            <div class="shield">◇</div>
+
+                            <div class="art-caption">
+                                SHIFT LEFT SECURITY
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <h3>DevSecOps Pipeline</h3>
+
+                            <p>
+                                Integrating code quality and container security
+                                checks into delivery workflows with tools such
+                                as SonarQube and Trivy.
+                            </p>
+
+                            <div class="tag-row">
+                                <span>SonarQube</span>
+                                <span>Trivy</span>
+                                <span>Docker</span>
+                                <span>DevSecOps</span>
+                            </div>
+
+                            <a class="project-link" href="https://github.com/vishwajeet937" target="_blank" rel="noopener noreferrer">
+                                Explore GitHub <span>↗</span>
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="section container" id="contact">
+
+            <div class="contact-panel">
+
+                <div class="section-kicker">LET'S CONNECT</div>
+
+                <h2>Let's Connect &amp; Collaborate</h2>
+
+                <p>
+                    Interested in DevOps, cloud engineering, automation or
+                    building reliable infrastructure? Feel free to connect
+                    and exchange ideas. I'm open to discussing opportunities
+                    and collaborating on technology projects.
+                </p>
+
+                <div class="contact-actions">
+
+                    <a class="btn btn-primary" href="mailto:vishwajeetkumar706514@gmail.com">
+                        Email Me
+                    </a>
+
+                    <a class="btn btn-ghost" href="tel:+919570381226">
+                        Call Me
+                    </a>
+
+                    <a class="btn btn-ghost"
+                       href="https://www.linkedin.com/in/vishwajeet-kumar-devops/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Connect on LinkedIn
+                    </a>
+
+                </div>
+
+                <div class="contact-email">
+
+                    <p>
+                        Email: vishwajeetkumar706514@gmail.com
+                    </p>
+
+                    <p>
+                        Phone: +91 9570381226
+                    </p>
+
+                    <p>
+                        LinkedIn:
+                        <a href="https://www.linkedin.com/in/vishwajeet-kumar-devops/"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            Connect with me
+                        </a>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer container">
+
+        <a class="brand" href="#home">
+
+            <span class="brand-mark">VK</span>
+
+            <span>
+                Vishwajeet <span class="accent">Portfolio.</span>
+            </span>
+
+        </a>
+
+        <span>
+            Designed &amp; built with care · ©
+            <span id="year"></span> Vishwajeet Kumar
+        </span>
+
+        <a href="#home">Back to top ↑</a>
+
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+    <script>
+
+        // Footer year
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+        // Smooth navigation
+        document.querySelectorAll('.nav-links a[href^="#"]').forEach(link => {
+
+            link.addEventListener('click', function(e) {
+
+                const target = document.querySelector(
+                    this.getAttribute('href')
+                );
+
+                if (target) {
+
+                    e.preventDefault();
+
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+
+                }
+
+            });
+
+        });
+
+        // Mobile navigation
+        const menuToggle = document.getElementById("menuToggle");
+        const navLinks = document.getElementById("navLinks");
+
+        if (menuToggle && navLinks) {
+
+            menuToggle.addEventListener("click", function() {
+
+                navLinks.classList.toggle("open");
+
+            });
+
+        }
+
+    </script>
+
+</body>
+</html>
