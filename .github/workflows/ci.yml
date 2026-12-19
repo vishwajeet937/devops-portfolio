@@ -1,0 +1,55 @@
+
+name: DevOps Portfolio CI Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: React Application Build
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: ./react-portfolio
+
+    steps:
+      - name: Checkout Source Code
+        uses: actions/checkout@v5
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+
+      - name: Check Node and NPM Versions
+        run: |
+          node --version
+          npm --version
+
+      - name: Install Dependencies
+        run: npm install
+
+      - name: Build React Application
+        run: npm run build
+
+      - name: Verify Build Output
+        run: |
+          if [ -d "dist" ]; then
+            echo "Build directory created successfully"
+            ls -la dist
+          else
+            echo "Build directory not found"
+            exit 1
+          fi
+
+      - name: Pipeline Success
+        run: echo "DevOps Portfolio CI Pipeline Completed Successfully!"
