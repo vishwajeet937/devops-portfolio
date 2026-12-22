@@ -14,7 +14,7 @@ on:
 
 jobs:
   build:
-    name: React Application Build
+    name: React Application Build and SonarQube Analysis
     runs-on: ubuntu-latest
 
     defaults:
@@ -24,6 +24,8 @@ jobs:
     steps:
       - name: Checkout Source Code
         uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
 
       - name: Setup Node.js
         uses: actions/setup-node@v5
@@ -37,6 +39,11 @@ jobs:
 
       - name: Install Dependencies
         run: npm install
+
+      - name: SonarQube Code Analysis
+        uses: SonarSource/sonarqube-scan-action@v9.0.0
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
 
       - name: Build React Application
         run: npm run build
